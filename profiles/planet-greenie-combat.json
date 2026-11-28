@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "chapter": "Planet Greenie",
+  "updated_utc": "2026-11-28T19:22:09.728274+00:00",
+  "geometry": null,
+  "minimap_image": null,
+  "candidate_regions": [],
+  "calibrations": {},
+  "validated_positions": [
+    {
+      "unit": "Joan",
+      "map": [
+        0.21159201687000026,
+        0.636112704230357
+      ],
+      "camera_profile": "overhead",
+      "terrain_category": "ground",
+      "successful_purchases": 1,
+      "radius_map_px": 13.6,
+      "route_distance_map_px": 7.791260421258954,
+      "footprint_radius_px_at_1080p": 14,
+      "act": 1
+    },
+    {
+      "unit": "Shinobi",
+      "map": [
+        0.20650721531677443,
+        0.7154588764981361
+      ],
+      "camera_profile": "overhead",
+      "terrain_category": "ground",
+      "successful_purchases": 1,
+      "radius_map_px": 25.3,
+      "route_distance_map_px": 12.442013507024711,
+      "footprint_radius_px_at_1080p": 14,
+      "act": 1
+    },
+    {
+      "unit": "Joan",
+      "map": [
+        0.14717866858933495,
+        0.645878144405435
+      ],
+      "camera_profile": "overhead",
+      "terrain_category": "ground",
+      "successful_purchases": 1,
+      "radius_map_px": 13.6,
+      "route_distance_map_px": 7.469439509719585,
+      "footprint_radius_px_at_1080p": 14,
+      "act": 1
+    },
+    {
+      "unit": "Shinobi",
+      "map": [
+        0.23116689253005565,
+        0.590190548619062
+      ],
+      "camera_profile": "overhead",
+      "terrain_category": "ground",
+      "successful_purchases": 1,
+      "radius_map_px": 25.3,
+      "route_distance_map_px": 13.947557595164191,
+      "footprint_radius_px_at_1080p": 14,
+      "act": 1
+    },
+    {
+      "unit": "Shinobi",
+      "map": [
+        0.3240203301493329,
+        0.6232585966079466
+      ],
+      "camera_profile": "overhead",
+      "terrain_category": "ground",
+      "successful_purchases": 1,
+      "radius_map_px": 25.3,
+      "route_distance_map_px": 20.544072308957222,
+      "footprint_radius_px_at_1080p": 14,
+      "act": 1
+    }
+  ],
+  "placement_failures": [],
+  "strategy": {}
+}

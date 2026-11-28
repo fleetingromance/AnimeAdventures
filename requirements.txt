@@ -1,0 +1,7 @@
+numpy==2.5.5
+opencv-python==5.1.0.95
+mss==10.2.0
+Pillow==13.0.0
+rapidocr-onnxruntime==1.4.4
+onnxruntime==1.32.0
+pytest==9.2.0

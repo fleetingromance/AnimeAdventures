@@ -1,0 +1,117 @@
+{
+  "assessment": "manual review of two automatically accepted road patches and one visually confirmed plank patch",
+  "reference": [
+    [
+      1360,
+      418
+    ],
+    [
+      1311,
+      255
+    ],
+    [
+      1263,
+      216
+    ]
+  ],
+  "before": [
+    [
+      1257,
+      404
+    ],
+    [
+      1244,
+      248
+    ],
+    [
+      1193,
+      201
+    ]
+  ],
+  "after": [
+    [
+      1328,
+      407
+    ],
+    [
+      1291,
+      250
+    ],
+    [
+      1245,
+      212
+    ]
+  ],
+  "before_error": {
+    "rmse_px": 82.599,
+    "max_px": 103.947,
+    "landmark_errors_px": [
+      103.947,
+      67.365,
+      71.589
+    ]
+  },
+  "after_error": {
+    "rmse_px": 25.232,
+    "max_px": 33.838,
+    "landmark_errors_px": [
+      33.838,
+      20.616,
+      18.439
+    ]
+  },
+  "alternate_plans": [
+    {
+      "center": [
+        510,
+        683
+      ],
+      "samples": [
+        [
+          510,
+          683
+        ],
+        [
+          496,
+          683
+        ],
+        [
+          500,
+          673
+        ]
+      ]
+    },
+    {
+      "center": [
+        446,
+        794
+      ],
+      "samples": [
+        [
+          446,
+          794
+        ],
+        [
+          460,
+          794
+        ],
+        [
+          432,
+          794
+        ]
+      ]
+    },
+    {
+      "center": [
+        683,
+        709
+      ],
+      "samples": [
+        [
+          683,
+          709
+        ]
+      ]
+    }
+  ]
+}

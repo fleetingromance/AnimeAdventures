@@ -1,0 +1,13 @@
+.venv*/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.pytest-manual-*/
+diagnostics/**
+recordings/**
+!**/.gitkeep
+*.zip
+*.pyc
+.env
+.env.*
+!.env.example

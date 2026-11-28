@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "retrieved_on": "2026-11-28",
+  "game_version": null,
+  "sources": {
+    "stats": "https://anime-adventures.info/unit-stats",
+    "bulby": "https://anime-adventures.info/unit/bulby",
+    "cyborg": "https://anime-adventures.info/unit/cyborg",
+    "live": "diagnostics/stage2-live-1795886803456316400/report.json",
+    "commander": "https://anime-adventures.info/unit/commander",
+    "older_account_live": "diagnostics/stage2-live-1795897180282862100/report.json",
+    "spirit_reaper": "https://anime-adventures.info/unit/spirit-reaper",
+    "ceo": "https://anime-adventures.info/unit/c-e-o",
+    "somber_buzzsaw": "https://anime-adventures.info/unit/somber-buzzsaw",
+    "captain_timeskip": "https://www.game.guide/captain-timeskip-value-anime-adventures",
+    "captain_limit": "https://bloxdex.gg/games/anime-adventures/wiki/captain-timeskip",
+    "elfy_sylph": "https://animeadventures.fandom.com/wiki/Module%3AUnitData/Data"
+  },
+  "notes": [
+    "Community values are advisory. Missing values are unknown. Listed range units are not screen or minimap pixels.",
+    "Hybrid is left unresolved at runtime because mixed targeting does not establish hybrid placement."
+  ],
+  "units": [
+    {
+      "name": "Fused Hero",
+      "terrain": "ground",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 112150,
+      "placement_limit": 3,
+      "max_upgrade": {
+        "damage": 70000,
+        "interval_seconds": 6,
+        "range_listed": 42,
+        "total_spend": 293650
+      },
+      "source": "stats",
+      "release": "Majin Saga"
+    },
+    {
+      "name": "Mage Slayer (Heavenly)",
+      "terrain": "ground",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 1300,
+      "placement_limit": 3,
+      "max_upgrade": {
+        "damage": 60000,
+        "interval_seconds": 6.5,
+        "range_listed": 37,
+        "total_spend": 98300
+      },
+      "source": "stats",
+      "release": "Shibuya District"
+    },
+    {
+      "name": "Captain (God)",
+      "terrain": "hybrid",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 1000,
+      "placement_limit": 3,
+      "max_upgrade": {
+        "damage": 45000,
+        "interval_seconds": 5,
+        "range_listed": 10,
+        "total_spend": 68500
+      },
+      "source": "stats",
+      "release": "Puppet Island"
+    },
+    {
+      "name": "Switchblade (Deception)",
+      "terrain": "ground",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 1300,
+      "placement_limit": 3,
+      "max_upgrade": {
+        "damage": 58500,
+        "interval_seconds": 11,
+        "range_listed": 45,
+        "total_spend": 78300
+      },
+      "source": "stats",
+      "release": "Assassin Town"
+    },
+    {
+      "name": "JIO (Over Heaven)",
+      "terrain": "hybrid",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 10000,
+      "placement_limit": 1,
+      "max_upgrade": {
+        "damage": 34500,
+        "interval_seconds": 6.5,
+        "range_listed": 35,
+        "total_spend": 125500
+      },
+      "source": "stats",
+      "release": "Christmas"
+    },
+    {
+      "name": "Senkuro (Six Tails)",
+      "terrain": "ground",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 2000,
+      "placement_limit": 3,
+      "max_upgrade": {
+        "damage": 34500,
+        "interval_seconds": 7,
+        "range_listed": 32,
+        "total_spend": 100500
+      },
+      "source": "stats",
+      "release": "Rain Village"
+    },
+    {
+      "name": "Mage Slayer",
+      "terrain": "ground",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 1300,
+      "placement_limit": 3,
+      "max_upgrade": {
+        "damage": 24000,
+        "interval_seconds": 7,
+        "range_listed": 33,
+        "total_spend": 46300
+      },
+      "source": "stats",
+      "release": "Shibuya District"
+    },
+    {
+      "name": "Carrot (Ultra)",
+      "terrain": "hill",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 1300,
+      "placement_limit": 4,
+      "max_upgrade": {
+        "damage": 21600,
+        "interval_seconds": 8,
+        "range_listed": 37,
+        "total_spend": 59800
+      },
+      "source": "stats",
+      "release": "Majin Saga"
+    },
+    {
+      "name": "Iron Sentinel (Arsenal)",
+      "terrain": "hill",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 1700,
+      "placement_limit": 2,
+      "max_upgrade": {
+        "damage": 13125,
+        "interval_seconds": 6.5,
+        "range_listed": 39,
+        "total_spend": 118250
+      },
+      "source": "stats",
+      "release": "Alien Spaceship"
+    },
+    {
+      "name": "Bulby",
+      "aliases": [
+        "Bulma"
+      ],
+      "terrain": "ground",
+      "roles": [
+        "farm"
+      ],
+      "placement_cost": 800,
+      "placement_limit": 1,
+      "base": {
+        "range_listed": 5,
+        "per_wave_income": 250
+      },
+      "upgrades": [
+        {
+          "cost": 1500,
+          "per_wave_income": 750
+        },
+        {
+          "cost": 3000,
+          "per_wave_income": 1500
+        },
+        {
+          "cost": 4500,
+          "per_wave_income": 3000
+        },
+        {
+          "cost": 7500,
+          "per_wave_income": 5000
+        },
+        {
+          "cost": 10000,
+          "per_wave_income": 8000
+        },
+        {
+          "cost": 12500,
+          "per_wave_income": 10000
+        }
+      ],
+      "source": "bulby"
+    },
+    {
+      "name": "Cyborg",
+      "terrain": "hill",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 550,
+      "placement_limit": 6,
+      "base": {
+        "damage": 16.5,
+        "range_listed": 15,
+        "interval_seconds": 4
+      },
+      "source": "cyborg",
+      "live_evidence": "older_account_live"
+    },
+    {
+      "name": "Joan",
+      "roles": [
+        "offensive"
+      ],
+      "terrain": "ground",
+      "placement_cost": 250,
+      "placement_limit": 6,
+      "source": "live"
+    },
+    {
+      "name": "Shinobi",
+      "roles": [
+        "offensive"
+      ],
+      "terrain": "ground",
+      "placement_cost": 350,
+      "placement_limit": 6,
+      "source": "live"
+    },
+    {
+      "name": "Fishi",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 1300,
+      "placement_limit": 3,
+      "source": "live"
+    },
+    {
+      "name": "Commander",
+      "aliases": [
+        "Orwin"
+      ],
+      "roles": [
+        "support"
+      ],
+      "specialties": [
+        "ally_buff",
+        "summoning"
+      ],
+      "support_target": "allies",
+      "terrain": "hybrid",
+      "placement_cost": 775,
+      "placement_limit": 6,
+      "base": {
+        "range_listed": 15
+      },
+      "active_abilities": [
+        {
+          "target": "physical allies in range",
+          "damage_bonus_fraction": 0.25,
+          "duration_seconds": 30,
+          "cooldown_seconds": 60
+        }
+      ],
+      "source": "commander"
+    },
+    {
+      "name": "Spirit Reaper",
+      "terrain": "ground",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 350,
+      "placement_limit": 6,
+      "base": {
+        "damage": 40,
+        "interval_seconds": 3.5,
+        "range_listed": 6
+      },
+      "source": "spirit_reaper",
+      "live_evidence": "older_account_live"
+    },
+    {
+      "name": "C.E.O.",
+      "terrain": "ground",
+      "roles": [
+        "farm"
+      ],
+      "placement_cost": 550,
+      "placement_limit": 3,
+      "farm_auto_upgrade": true,
+      "base": {
+        "per_wave_income": 200
+      },
+      "upgrades": [
+        {
+          "cost": 1000,
+          "per_wave_income": 500
+        },
+        {
+          "cost": 1750,
+          "per_wave_income": 1000
+        },
+        {
+          "cost": 2500,
+          "per_wave_income": 1750
+        },
+        {
+          "cost": 3000,
+          "per_wave_income": 2500
+        }
+      ],
+      "source": "ceo",
+      "live_evidence": "older_account_live"
+    },
+    {
+      "name": "Somber (Buzzsaw)",
+      "terrain": "ground",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 1400,
+      "placement_limit": 4,
+      "evolves_from": "Somber",
+      "base": {
+        "damage": 1108.8,
+        "interval_seconds": 6,
+        "range_listed": 22
+      },
+      "source": "somber_buzzsaw"
+    },
+    {
+      "name": "Captain (Timeskip)",
+      "terrain": "hybrid",
+      "roles": [
+        "offensive"
+      ],
+      "placement_cost": 1000,
+      "placement_limit": 3,
+      "placement_limit_source": "captain_limit",
+      "evolves_to": "Captain (God)",
+      "base": {
+        "damage": 1000,
+        "interval_seconds": 7,
+        "range_listed": 10
+      },
+      "source": "captain_timeskip"
+    },
+    {
+      "name": "Elfy (Sylph)",
+      "terrain": "hybrid",
+      "role": "support",
+      "roles": [
+        "support",
+        "offensive"
+      ],
+      "support_target": "allies",
+      "placement_cost": 1000,
+      "placement_limit": 6,
+      "placement_limit_scope": "global",
+      "evolves_from": "Elfy",
+      "base": {
+        "damage": 450,
+        "interval_seconds": 10,
+        "range_listed": 25
+      },
+      "source": "elfy_sylph"
+    }
+  ]
+}

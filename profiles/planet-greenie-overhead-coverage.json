@@ -1,0 +1,23 @@
+{
+  "reference": "diagnostics/stage2-overhead-sample/pre-match.png",
+  "coordinates": "reference client pixels to 256-square minimap pixels",
+  "source": "Verified purchase positions and native minimap ring centers from stage2-live-1795848738088702600, after verifying the same pose from vote to active handoff",
+  "model": "affine",
+  "uncertainty_map_px": 6,
+  "leave_one_out_rmse_screen_px": 21.3,
+  "leave_one_out_max_screen_px": 38.5,
+  "leave_one_out_rmse_map_px": 2.35,
+  "leave_one_out_max_map_px": 4.39,
+  "pairs": [
+    [[640, 400], [34.5, 155.5]],
+    [[840, 420], [57, 157.5]],
+    [[1080, 600], [82.2, 176.4]],
+    [[800, 620], [51.5, 180.5]],
+    [[700, 620], [41, 180]],
+    [[1080, 400], [83.5, 156.5]],
+    [[660, 480], [39, 165]],
+    [[660, 560], [38.5, 175.5]],
+    [[860, 660], [60, 183.5]],
+    [[860, 340], [58, 146]]
+  ]
+}

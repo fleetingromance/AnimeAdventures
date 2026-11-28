@@ -1,0 +1,13 @@
+[
+  {"image":"playlo.png","state":"LOBBY","overlays":[],"values":{"player_level":1,"gems":790}},
+  {"image":"playui.png","state":"LOBBY","overlays":[],"values":{"menu":"Where do you want to Play?"},"uncertainty":"Lobby mode chooser, not a documented overlay class."},
+  {"image":"stageui.png","state":"STAGE_SELECTION","overlays":[],"values":{"world":"Planet Greenie"}},
+  {"image":"actualstageui.png","state":"STAGE_SELECTION","overlays":[],"values":{"world":"Planet Greenie","selected_act":2,"difficulty":"Normal"}},
+  {"image":"worldskipprompt.png","state":"WORLD_SKIP_CONFIRMATION","overlays":[],"values":{"world":"Planet Greenie"}},
+  {"image":"startui.png","state":"MATCH_CONFIRMATION","overlays":["CHAT_OPEN"],"values":{"difficulty":"Normal"}},
+  {"image":"roundstartui.png","state":"UNKNOWN","overlays":[],"values":{"chapter":"Planet Greenie","act":1,"currency":0},"uncertainty":"Chapter intro shown without a vote or wave. Could be a match-load transition."},
+  {"image":"betterroundstartui.png","state":"PRE_MATCH_START","overlays":[],"values":{"currency":0,"vote":"0/1","countdown":23},"minimap":[0.851,0.744,0.995,0.997]},
+  {"image":"duringround.png","state":"ACTIVE_MATCH","overlays":["SKIP_WAVE_PROMPT","CHAT_OPEN"],"values":{"chapter":"Planet Greenie","act":1,"wave":3,"base_health":[90,90],"currency":170},"minimap":[0.856,0.741,1.0,0.996]},
+  {"image":"victory.png","state":"VICTORY","overlays":[],"values":{"act":1,"base_health":[76.5,90],"waves_completed":15,"clear_time":"06:49"},"minimap":[0.852,0.744,0.995,0.998]},
+  {"image":"item.png","state":"ITEM_REWARD","overlays":["CHAT_OPEN"],"values":{"item":"Spirit Bean","quantity":2,"rarity":"Common"},"minimap":[0.849,0.742,0.994,0.997]}
+]

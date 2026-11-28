@@ -1,0 +1,737 @@
+{
+  "manual": {
+    "a_reused_in_b": {
+      "rmse_px": 64.106,
+      "max_px": 80.617,
+      "landmark_errors_px": [
+        80.617,
+        47.968,
+        59.404
+      ]
+    },
+    "b_independent": [
+      3.336428708848348,
+      1.4744219986520122,
+      0.11105223950539493
+    ],
+    "a_same_view": [
+      5.140712326272488,
+      0.4624759594071941,
+      2.6901514925941163
+    ]
+  },
+  "clean_pair": {
+    "all_sift": {
+      "accepted": true,
+      "correspondence": "keypoints",
+      "matches": 1073,
+      "inliers": 902,
+      "reason": null,
+      "inlier_rmse_px": 0.4580274463665554,
+      "ground_support_fraction": 0.9502370748828722,
+      "road_agreement": null,
+      "held_out": {
+        "rmse_px": 64.077,
+        "max_px": 80.579,
+        "landmark_errors_px": [
+          80.579,
+          47.942,
+          59.383
+        ]
+      },
+      "projection_px": [
+        [
+          709.1484239787559,
+          664.1166416390317
+        ],
+        [
+          946.552605899455,
+          338.1016910394747
+        ],
+        [
+          1186.8577722611249,
+          372.8775602289866
+        ]
+      ],
+      "held_out_in_support": [
+        true,
+        true,
+        true
+      ],
+      "ref_to_current": [
+        [
+          0.9999194210517826,
+          3.636807397011454e-06,
+          0.019158852307767957
+        ],
+        [
+          7.324377354403651e-05,
+          0.9997225251311836,
+          -0.05628729740471706
+        ],
+        [
+          -3.627752147172608e-08,
+          -2.0869871056469218e-08,
+          1.0
+        ]
+      ],
+      "seconds": 0.309
+    },
+    "all_akaze": {
+      "accepted": false,
+      "reason": "AKAZE is unavailable in the installed OpenCV build",
+      "seconds": 0.001
+    },
+    "all_orb": {
+      "accepted": true,
+      "correspondence": "keypoints",
+      "matches": 743,
+      "inliers": 698,
+      "reason": null,
+      "inlier_rmse_px": 0.6460179382644898,
+      "ground_support_fraction": 0.8453054388952844,
+      "road_agreement": null,
+      "held_out": {
+        "rmse_px": 64.088,
+        "max_px": 80.58,
+        "landmark_errors_px": [
+          80.58,
+          47.963,
+          59.399
+        ]
+      },
+      "projection_px": [
+        [
+          709.1522211428102,
+          664.1034921364832
+        ],
+        [
+          946.5722334305833,
+          338.11236148599863
+        ],
+        [
+          1186.8749671589833,
+          372.87147161145066
+        ]
+      ],
+      "held_out_in_support": [
+        true,
+        true,
+        true
+      ],
+      "ref_to_current": [
+        [
+          1.0000548802826992,
+          1.6430018220803488e-05,
+          -0.0253504641295479
+        ],
+        [
+          3.919530117420938e-05,
+          0.9997113054523425,
+          0.014842540257588958
+        ],
+        [
+          1.8184671897518726e-08,
+          4.040411015192978e-08,
+          1.0
+        ]
+      ],
+      "seconds": 0.608
+    },
+    "hud_sift": {
+      "accepted": true,
+      "correspondence": "keypoints",
+      "matches": 40,
+      "inliers": 23,
+      "reason": null,
+      "inlier_rmse_px": 0.9476107736811861,
+      "ground_support_fraction": 0.1133730687657219,
+      "road_agreement": null,
+      "held_out": {
+        "rmse_px": 25.466,
+        "max_px": 42.275,
+        "landmark_errors_px": [
+          42.275,
+          10.811,
+          6.44
+        ]
+      },
+      "projection_px": [
+        [
+          671.9822734820193,
+          653.9703499835484
+        ],
+        [
+          888.1929373489752,
+          331.69714640356824
+        ],
+        [
+          1134.233247286124,
+          366.62005556300505
+        ]
+      ],
+      "held_out_in_support": [
+        false,
+        true,
+        true
+      ],
+      "ref_to_current": [
+        [
+          0.9659628069135369,
+          0.053921168577438366,
+          -66.15467469007264
+        ],
+        [
+          -0.004901941800066391,
+          0.9579584454419829,
+          4.258602603329532
+        ],
+        [
+          -1.9461684318218562e-05,
+          -1.7979445792833615e-05,
+          1.0
+        ]
+      ],
+      "seconds": 0.242
+    },
+    "hud_akaze": {
+      "accepted": false,
+      "reason": "AKAZE is unavailable in the installed OpenCV build",
+      "seconds": 0.001
+    },
+    "hud_orb": {
+      "accepted": true,
+      "correspondence": "keypoints",
+      "matches": 331,
+      "inliers": 219,
+      "reason": null,
+      "inlier_rmse_px": 1.6001690513351572,
+      "ground_support_fraction": 0.2112184327585181,
+      "road_agreement": null,
+      "held_out": {
+        "rmse_px": 7.921,
+        "max_px": 11.346,
+        "landmark_errors_px": [
+          6.344,
+          11.346,
+          4.386
+        ]
+      },
+      "projection_px": [
+        [
+          636.3427883602247,
+          649.1400855793421
+        ],
+        [
+          887.7003408695035,
+          330.9727016889711
+        ],
+        [
+          1132.3825711905026,
+          365.1710604465212
+        ]
+      ],
+      "held_out_in_support": [
+        true,
+        true,
+        true
+      ],
+      "ref_to_current": [
+        [
+          0.9593056736786582,
+          -0.11292572199211216,
+          -24.426489400452862
+        ],
+        [
+          0.0035126834716057843,
+          0.8529552009910597,
+          23.44676766986371
+        ],
+        [
+          -5.504520663446046e-06,
+          -0.00012538683983224667,
+          1.0
+        ]
+      ],
+      "seconds": 0.059
+    },
+    "ground_sift": {
+      "accepted": false,
+      "correspondence": "keypoints",
+      "matches": 3,
+      "inliers": 0,
+      "reason": "too few correspondences",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null,
+      "seconds": 0.336
+    },
+    "ground_akaze": {
+      "accepted": false,
+      "reason": "AKAZE is unavailable in the installed OpenCV build",
+      "seconds": 0.077
+    },
+    "ground_orb": {
+      "accepted": false,
+      "correspondence": "keypoints",
+      "matches": 20,
+      "inliers": 13,
+      "reason": "inliers cover too little two-dimensional ground",
+      "inlier_rmse_px": 1.3958267813692886,
+      "ground_support_fraction": 0.00904626515151275,
+      "road_agreement": null,
+      "seconds": 0.122
+    },
+    "orb_road_checked": {
+      "accepted": true,
+      "correspondence": "keypoints",
+      "matches": 331,
+      "inliers": 219,
+      "reason": null,
+      "inlier_rmse_px": 1.6001690513351572,
+      "ground_support_fraction": 0.2112184327585181,
+      "road_agreement": 0.8924501231693782,
+      "held_out": {
+        "rmse_px": 7.921,
+        "max_px": 11.346,
+        "landmark_errors_px": [
+          6.344,
+          11.346,
+          4.386
+        ]
+      },
+      "projection_px": [
+        [
+          636.3427883602247,
+          649.1400855793421
+        ],
+        [
+          887.7003408695035,
+          330.9727016889711
+        ],
+        [
+          1132.3825711905026,
+          365.1710604465212
+        ]
+      ],
+      "held_out_in_support": [
+        true,
+        true,
+        true
+      ],
+      "ref_to_current": [
+        [
+          0.9593056736786582,
+          -0.11292572199211216,
+          -24.426489400452862
+        ],
+        [
+          0.0035126834716057843,
+          0.8529552009910597,
+          23.44676766986371
+        ],
+        [
+          -5.504520663446046e-06,
+          -0.00012538683983224667,
+          1.0
+        ]
+      ]
+    },
+    "path_corners": {
+      "accepted": false,
+      "correspondence": "road corners",
+      "matches": 4,
+      "inliers": 4,
+      "reason": "insufficient inlier support",
+      "inlier_rmse_px": 4.747361426919402e-13,
+      "ground_support_fraction": 0.029546973473196785,
+      "road_agreement": null
+    },
+    "path_segments": {
+      "accepted": true,
+      "correspondence": "road segments",
+      "matches": 6,
+      "inliers": 5,
+      "reason": null,
+      "inlier_rmse_px": 0.16070663775291189,
+      "ground_support_fraction": 0.05544749849151556,
+      "road_agreement": 0.779082879158053,
+      "held_out": {
+        "rmse_px": 5.741,
+        "max_px": 7.154,
+        "landmark_errors_px": [
+          7.154,
+          6.349,
+          2.715
+        ]
+      },
+      "projection_px": [
+        [
+          636.8057238219451,
+          646.7959219774266
+        ],
+        [
+          905.226657492371,
+          333.24277717703336
+        ],
+        [
+          1126.4573204356273,
+          362.7653986952602
+        ]
+      ],
+      "held_out_in_support": [
+        false,
+        true,
+        false
+      ],
+      "ref_to_current": [
+        [
+          0.8236209141545908,
+          -0.18626784000614618,
+          129.1716748111113
+        ],
+        [
+          -0.029995006257553383,
+          0.8594512134799616,
+          49.11751033512958
+        ],
+        [
+          -4.755546916559928e-05,
+          -6.102934553175347e-05,
+          1.0
+        ]
+      ]
+    },
+    "path_only": {
+      "accepted": true,
+      "correspondence": "road segments",
+      "matches": 6,
+      "inliers": 5,
+      "reason": null,
+      "inlier_rmse_px": 0.3500161771700245,
+      "ground_support_fraction": 0.05544749849151556,
+      "road_agreement": 0.8415192573077406,
+      "held_out": {
+        "rmse_px": 5.147,
+        "max_px": 8.546,
+        "landmark_errors_px": [
+          8.546,
+          2.332,
+          1.0
+        ]
+      },
+      "projection_px": [
+        [
+          638.2538047789675,
+          646.7854877426645
+        ],
+        [
+          900.8018706491466,
+          333.4799494493291
+        ],
+        [
+          1128.0520753623114,
+          364.0015967995128
+        ]
+      ],
+      "held_out_in_support": [
+        false,
+        true,
+        false
+      ],
+      "ref_to_current": [
+        [
+          0.8676871944629586,
+          -0.13788578848638727,
+          81.16589278528801
+        ],
+        [
+          -0.024491737129391122,
+          0.8902636239027694,
+          38.96757311911167
+        ],
+        [
+          -3.97596095230575e-05,
+          -3.623057082241622e-05,
+          1.0
+        ]
+      ]
+    },
+    "selected": {
+      "accepted": true,
+      "correspondence": "road segments",
+      "matches": 6,
+      "inliers": 5,
+      "reason": null,
+      "inlier_rmse_px": 0.16070663775291189,
+      "ground_support_fraction": 0.05544749849151556,
+      "road_agreement": 0.779082879158053,
+      "held_out": {
+        "rmse_px": 5.741,
+        "max_px": 7.154,
+        "landmark_errors_px": [
+          7.154,
+          6.349,
+          2.715
+        ]
+      },
+      "projection_px": [
+        [
+          636.8057238219451,
+          646.7959219774266
+        ],
+        [
+          905.226657492371,
+          333.24277717703336
+        ],
+        [
+          1126.4573204356273,
+          362.7653986952602
+        ]
+      ],
+      "held_out_in_support": [
+        false,
+        true,
+        false
+      ],
+      "ref_to_current": [
+        [
+          0.8236209141545908,
+          -0.18626784000614618,
+          129.1716748111113
+        ],
+        [
+          -0.029995006257553383,
+          0.8594512134799616,
+          49.11751033512958
+        ],
+        [
+          -4.755546916559928e-05,
+          -6.102934553175347e-05,
+          1.0
+        ]
+      ]
+    },
+    "ground_comparison_seconds": 0.236
+  },
+  "exploratory_pair": {
+    "orb_road_checked": {
+      "accepted": true,
+      "correspondence": "keypoints",
+      "matches": 305,
+      "inliers": 192,
+      "reason": null,
+      "inlier_rmse_px": 1.5298815223355955,
+      "ground_support_fraction": 0.13597115509115362,
+      "road_agreement": 0.5053373052814497,
+      "held_out": {
+        "rmse_px": 50.547,
+        "max_px": 74.497,
+        "landmark_errors_px": [
+          18.264,
+          42.211,
+          74.497
+        ]
+      },
+      "projection_px": [
+        [
+          690.2322781393782,
+          665.7833414633124
+        ],
+        [
+          903.5972701623031,
+          328.77850195194276
+        ],
+        [
+          1111.7763112936746,
+          355.7367038335428
+        ]
+      ],
+      "held_out_in_support": [
+        true,
+        false,
+        false
+      ],
+      "ref_to_current": [
+        [
+          0.9948336318546543,
+          0.016765618635706452,
+          26.842055220215425
+        ],
+        [
+          -0.009422871072399516,
+          1.025109524674763,
+          10.818113003405262
+        ],
+        [
+          6.537494081935837e-05,
+          -0.00010872287363413906,
+          1.0
+        ]
+      ]
+    },
+    "path_corners": {
+      "accepted": false,
+      "correspondence": "road corners",
+      "matches": 1,
+      "inliers": 0,
+      "reason": "too few correspondences",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "path_segments": {
+      "accepted": false,
+      "correspondence": "road segments",
+      "matches": 3,
+      "inliers": 0,
+      "reason": "fewer than five observable road segments",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "path_only": {
+      "accepted": false,
+      "correspondence": "road segments",
+      "matches": 5,
+      "inliers": 0,
+      "reason": "road segments have no coherent planar fit",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "selected": {
+      "accepted": false,
+      "correspondence": "keypoints",
+      "matches": 0,
+      "inliers": 0,
+      "reason": "no independently corroborated or strongly supported road fit",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "ground_comparison_seconds": 0.198
+  },
+  "default_zoom_target": {
+    "orb_road_checked": {
+      "accepted": false,
+      "correspondence": "keypoints",
+      "matches": 32,
+      "inliers": 28,
+      "reason": "inliers cover too little two-dimensional ground",
+      "inlier_rmse_px": 0.3040952285092396,
+      "ground_support_fraction": 0.0012378879135041957,
+      "road_agreement": null
+    },
+    "path_corners": {
+      "accepted": false,
+      "correspondence": "road corners",
+      "matches": 0,
+      "inliers": 0,
+      "reason": "no road-validated feature seed",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "path_segments": {
+      "accepted": false,
+      "correspondence": "road segments",
+      "matches": 0,
+      "inliers": 0,
+      "reason": "no road-validated feature seed",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "path_only": {
+      "accepted": false,
+      "correspondence": "road segments",
+      "matches": 0,
+      "inliers": 0,
+      "reason": "no plausible similar-view road-mask translation",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "selected": {
+      "accepted": false,
+      "correspondence": "keypoints",
+      "matches": 0,
+      "inliers": 0,
+      "reason": "no independently corroborated or strongly supported road fit",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "ground_comparison_seconds": 0.148
+  },
+  "road_occluded": {
+    "orb_road_checked": {
+      "accepted": false,
+      "correspondence": "keypoints",
+      "matches": 242,
+      "inliers": 178,
+      "reason": "warped road masks disagree",
+      "inlier_rmse_px": 1.3220924834256091,
+      "ground_support_fraction": 0.1453856814740222,
+      "road_agreement": 0.11597754763222388
+    },
+    "path_corners": {
+      "accepted": false,
+      "correspondence": "road corners",
+      "matches": 0,
+      "inliers": 0,
+      "reason": "no road-validated feature seed",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "path_segments": {
+      "accepted": false,
+      "correspondence": "road segments",
+      "matches": 0,
+      "inliers": 0,
+      "reason": "no road-validated feature seed",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "path_only": {
+      "accepted": false,
+      "correspondence": "road segments",
+      "matches": 0,
+      "inliers": 0,
+      "reason": "road-only initialization needs two comparable visible road masks",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "selected": {
+      "accepted": false,
+      "correspondence": "keypoints",
+      "matches": 0,
+      "inliers": 0,
+      "reason": "no independently corroborated or strongly supported road fit",
+      "inlier_rmse_px": null,
+      "ground_support_fraction": 0.0,
+      "road_agreement": null
+    },
+    "ground_comparison_seconds": 0.097
+  },
+  "synthetic_overhead": {
+    "accepted": true,
+    "matches": 11,
+    "inliers": 11,
+    "reason": null,
+    "road_agreement": 1.0,
+    "held_out": {
+      "rmse_px": 0.385,
+      "max_px": 0.609,
+      "landmark_errors_px": [
+        0.063,
+        0.264,
+        0.609
+      ]
+    }
+  }
+}

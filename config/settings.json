@@ -1,0 +1,21 @@
+{
+  "target_fps": 10,
+  "ocr_interval_seconds": 2.5,
+  "minimap_interval_seconds": 0.8,
+  "candidate_radius_minimap_px": 25,
+  "road_clearance_px_at_1080p": 18,
+  "placement_retry_interval_ms": 250,
+  "placement_retry_timeout_seconds": 12,
+  "stage2": {
+    "retry_seconds": 9,
+    "upgrade_after_units": 3,
+    "upgrade_wait_seconds": 14,
+    "upgrade_reserve_yen": 600
+  },
+  "candidate_weights": [0.45, 0.25, 0.15, 0.10, 0.05],
+  "loadout": [
+    {"slot":1,"unit":"Joan","placement_cost":250,"placement_limit":6,"footprint_radius_px_at_1080p":14},
+    {"slot":2,"unit":"Shinobi","placement_cost":350,"placement_limit":6,"footprint_radius_px_at_1080p":14},
+    {"slot":3,"unit":"Ghoul","placement_cost":400,"placement_limit":5,"footprint_radius_px_at_1080p":16}
+  ]
+}

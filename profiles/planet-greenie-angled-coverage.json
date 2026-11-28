@@ -1,0 +1,15 @@
+{
+  "reference": "diagnostics/stage2-live-1795841052870202300/36-deployment-ready.png",
+  "coordinates": "reference client pixels to 256-square minimap pixels",
+  "source": "Act 6 verified purchase points paired with corroborated native minimap range-circle centers",
+  "uncertainty_map_px": 6,
+  "pairs": [
+    [[680, 520], [52.2, 145.8]],
+    [[500, 400], [36.6, 132.6]],
+    [[540, 800], [52.8, 163.2]],
+    [[1340, 460], [93.6, 140.4]],
+    [[1480, 340], [109.8, 121.8]],
+    [[660, 740], [58.2, 160.2]],
+    [[780, 460], [59.4, 139.2]]
+  ]
+}
